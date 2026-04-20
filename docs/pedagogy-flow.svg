@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Pedagogy flow: feel the problem, read guided, build the simulation">
+  <rect width="1200" height="96" fill="#f5efe0"/>
+
+  <!-- Three phase boxes -->
+  <g font-family="Georgia, serif" fill="#1c2a44">
+    <!-- Phase 1 -->
+    <rect x="60" y="20" width="300" height="56" fill="none" stroke="#1c2a44" stroke-width="1"/>
+    <text x="74" y="42" font-family="Courier New, monospace" font-size="10" fill="#7c1f1f">PHASE 1 · 5 min</text>
+    <text x="74" y="62" font-size="18" font-style="italic">Feel the problem</text>
+
+    <!-- Arrow 1 -->
+    <line x1="370" y1="48" x2="430" y2="48" stroke="#1c2a44" stroke-width="1"/>
+    <polygon points="430,48 424,44 424,52" fill="#1c2a44"/>
+
+    <!-- Phase 2 -->
+    <rect x="440" y="20" width="300" height="56" fill="none" stroke="#1c2a44" stroke-width="1"/>
+    <text x="454" y="42" font-family="Courier New, monospace" font-size="10" fill="#7c1f1f">PHASE 2 · read chapter</text>
+    <text x="454" y="62" font-size="18" font-style="italic">Read the theory</text>
+
+    <!-- Arrow 2 -->
+    <line x1="750" y1="48" x2="810" y2="48" stroke="#1c2a44" stroke-width="1"/>
+    <polygon points="810,48 804,44 804,52" fill="#1c2a44"/>
+
+    <!-- Phase 3 -->
+    <rect x="820" y="20" width="320" height="56" fill="none" stroke="#1c2a44" stroke-width="1"/>
+    <text x="834" y="42" font-family="Courier New, monospace" font-size="10" fill="#7c1f1f">PHASE 3 · write code · pass tests</text>
+    <text x="834" y="62" font-size="18" font-style="italic">Build the simulation</text>
+  </g>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Direct-Current Machines: a simulation companion">
+  <!-- Background -->
+  <rect width="1200" height="320" fill="#f5efe0"/>
+
+  <!-- Thin rule at top and bottom (blueprint feel) -->
+  <line x1="40" y1="36" x2="1160" y2="36" stroke="#1c2a44" stroke-width="1"/>
+  <line x1="40" y1="284" x2="1160" y2="284" stroke="#1c2a44" stroke-width="1"/>
+
+  <!-- Tiny label like a blueprint drawing number, top right -->
+  <text x="1160" y="30" font-family="Courier New, monospace" font-size="11" fill="#6a5d3f" text-anchor="end">DWG · DC-MACH · 2nd ed.</text>
+  <text x="40" y="30" font-family="Courier New, monospace" font-size="11" fill="#6a5d3f">ISBN 0-07-093409-6</text>
+
+  <!-- Left block: the cutaway illustration -->
+  <g transform="translate(120, 160)">
+    <!-- Stator yoke (outer ring) -->
+    <circle cx="0" cy="0" r="98" fill="none" stroke="#1c2a44" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#1c2a44" stroke-width="1"/>
+
+    <!-- Field poles (top and bottom) -->
+    <path d="M -22,-88 L 22,-88 L 28,-55 L -28,-55 Z" fill="#1c2a44" opacity="0.85"/>
+    <path d="M -22,88 L 22,88 L 28,55 L -28,55 Z" fill="#1c2a44" opacity="0.85"/>
+    <!-- Field winding hatching on poles -->
+    <g stroke="#f5efe0" stroke-width="0.8">
+      <line x1="-24" y1="-82" x2="24" y2="-82"/>
+      <line x1="-25" y1="-76" x2="25" y2="-76"/>
+      <line x1="-26" y1="-70" x2="26" y2="-70"/>
+      <line x1="-27" y1="-64" x2="27" y2="-64"/>
+      <line x1="-24" y1="82" x2="24" y2="82"/>
+      <line x1="-25" y1="76" x2="25" y2="76"/>
+      <line x1="-26" y1="70" x2="26" y2="70"/>
+      <line x1="-27" y1="64" x2="27" y2="64"/>
+    </g>
+
+    <!-- Pole labels N / S -->
+    <text x="0" y="-68" font-family="Georgia, serif" font-size="14" fill="#f5efe0" text-anchor="middle" font-style="italic">N</text>
+    <text x="0" y="76" font-family="Georgia, serif" font-size="14" fill="#f5efe0" text-anchor="middle" font-style="italic">S</text>
+
+    <!-- Armature (inner rotating drum) -->
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#1c2a44" stroke-width="1.8"/>
+    <!-- Armature slots -->
+    <g stroke="#1c2a44" stroke-width="1">
+      <line x1="0" y1="-42" x2="0" y2="-36"/>
+      <line x1="30" y1="-30" x2="26" y2="-26"/>
+      <line x1="42" y1="0" x2="36" y2="0"/>
+      <line x1="30" y1="30" x2="26" y2="26"/>
+      <line x1="0" y1="42" x2="0" y2="36"/>
+      <line x1="-30" y1="30" x2="-26" y2="26"/>
+      <line x1="-42" y1="0" x2="-36" y2="0"/>
+      <line x1="-30" y1="-30" x2="-26" y2="-26"/>
+    </g>
+
+    <!-- Commutator (central small circle) -->
+    <circle cx="0" cy="0" r="14" fill="none" stroke="#1c2a44" stroke-width="1.4"/>
+    <line x1="-14" y1="0" x2="14" y2="0" stroke="#1c2a44" stroke-width="0.8"/>
+    <line x1="0" y1="-14" x2="0" y2="14" stroke="#1c2a44" stroke-width="0.8"/>
+
+    <!-- Brush arrows (indicating brush positions at the neutral plane) -->
+    <line x1="-118" y1="0" x2="-100" y2="0" stroke="#7c1f1f" stroke-width="2"/>
+    <polygon points="-100,0 -105,-3 -105,3" fill="#7c1f1f"/>
+    <text x="-120" y="4" font-family="Courier New, monospace" font-size="9" fill="#7c1f1f" text-anchor="end">brush</text>
+
+    <line x1="118" y1="0" x2="100" y2="0" stroke="#7c1f1f" stroke-width="2"/>
+    <polygon points="100,0 105,-3 105,3" fill="#7c1f1f"/>
+    <text x="120" y="4" font-family="Courier New, monospace" font-size="9" fill="#7c1f1f">brush</text>
+
+    <!-- Rotation arrow -->
+    <path d="M 0,-120 A 120,120 0 0,1 84,-84" fill="none" stroke="#1c2a44" stroke-width="1" stroke-dasharray="3,3"/>
+    <polygon points="84,-84 82,-76 91,-78" fill="#1c2a44"/>
+    <text x="70" y="-108" font-family="Georgia, serif" font-size="10" fill="#1c2a44" font-style="italic">ω</text>
+  </g>
+
+  <!-- Right block: title + metadata -->
+  <g transform="translate(290, 0)">
+    <!-- Main title -->
+    <text x="0" y="130" font-family="Georgia, serif" font-size="54" font-weight="normal" fill="#1c2a44" letter-spacing="1">Direct-Current Machines</text>
+    <text x="4" y="162" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#5a4a28">A simulation companion to the textbook by Liwschitz-Garik &amp; Whipple</text>
+
+    <!-- Divider -->
+    <line x1="4" y1="184" x2="420" y2="184" stroke="#1c2a44" stroke-width="0.6"/>
+
+    <!-- Methodology tagline -->
+    <text x="4" y="210" font-family="Courier New, monospace" font-size="13" fill="#1c2a44">pain → theory → construction</text>
+
+    <!-- Stats row -->
+    <g font-family="Courier New, monospace" font-size="11" fill="#5a4a28">
+      <text x="4" y="240">9 chapters</text>
+      <text x="140" y="240">· python 3.10+</text>
+      <text x="284" y="240">· numpy · scipy · matplotlib</text>
+      <text x="4" y="258">pytest from day one · todo-scaffolded src · interactive visualisations</text>
+    </g>
+  </g>
+
+  <!-- Right-edge small characteristic curve (V–I of a shunt generator) — an in-domain signal -->
+  <g transform="translate(980, 90)" fill="none" stroke="#1c2a44" stroke-width="1.2">
+    <!-- Axes -->
+    <line x1="0" y1="140" x2="160" y2="140"/>
+    <line x1="0" y1="140" x2="0" y2="0"/>
+    <!-- V–I curve of a shunt generator: slight droop then sharper drop -->
+    <path d="M 2,16 C 40,20 80,28 110,48 S 150,120 158,138" />
+    <!-- Ticks -->
+    <line x1="0" y1="138" x2="0" y2="142" stroke="#1c2a44"/>
+    <line x1="158" y1="138" x2="158" y2="142" stroke="#1c2a44"/>
+    <!-- Axis labels -->
+    <text x="-4" y="4" font-family="Georgia, serif" font-size="11" fill="#1c2a44" text-anchor="end" font-style="italic">V</text>
+    <text x="160" y="156" font-family="Georgia, serif" font-size="11" fill="#1c2a44" text-anchor="middle" font-style="italic">I</text>
+    <text x="80" y="172" font-family="Courier New, monospace" font-size="9" fill="#5a4a28" text-anchor="middle">shunt-generator V–I</text>
+  </g>
+</svg>

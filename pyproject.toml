@@ -1,0 +1,33 @@
+[project]
+name = "liwschitz-garik-dc-machines"
+version = "0.1.0"
+description = "Hands-on simulation companion to Liwschitz-Garik & Whipple's DC Machines textbook."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.1",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["dcmachines*"]
+
+[tool.pytest.ini_options]
+testpaths = ["ch01-dc-machine-principles", "ch02-commutation-principles",
+             "ch03-generator-fundamentals", "ch04-generator-characteristics",
+             "ch05-generator-characteristics-2", "ch06-dc-motor-characteristics",
+             "ch07-dc-motor-characteristics-2", "ch08-speed-control-and-efficiency",
+             "ch09-motor-starting-starters-and-braking"]
+python_files = "test_*.py"
+addopts = "-ra --strict-markers"
